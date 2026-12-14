@@ -47,11 +47,11 @@ export function Hero() {
           </div>
 
           {/* Supporting statement */}
-          <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-display font-bold uppercase tracking-[0.06em] text-[#F5F5F5] leading-[1.1] max-w-4xl mx-auto">
-            Believe in Your <span className="text-[#C8A45D]">Potential</span>. Build Your{" "}
-            <span className="text-[#C8A45D]">Future</span>. Become{" "}
-            <span className="text-[#C8A45D]">Elite</span>.
-          </h1>
+          <p className="text-lg sm:text-xl md:text-2xl font-normal text-[#F5F5F5] leading-relaxed max-w-2xl mx-auto">
+            Believe in Your <span className="text-[#C8A45D] font-bold">Potential</span>. Build Your{" "}
+            <span className="text-[#C8A45D] font-bold">Future</span>. Become{" "}
+            <span className="text-[#C8A45D] font-bold">Elite</span>.
+          </p>
 
           {/* Action CTAs */}
           <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-4">
