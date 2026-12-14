@@ -38,14 +38,6 @@ export function Hero() {
           transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
           className="max-w-3xl mx-auto text-center space-y-8"
         >
-          {/* Live Agency Status Eyebrow */}
-          <div className="inline-flex items-center gap-2.5 px-3 py-1 bg-[#14161A]/80 backdrop-blur-md border border-white/10">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#45AAA1]" />
-            <span className="text-[11px] uppercase tracking-[0.24em] text-[#B4B8BF] font-display font-semibold">
-              FOOTBALL AGENCY · LONDON, UK
-            </span>
-          </div>
-
           {/* Supporting statement */}
           <p className="text-lg sm:text-xl md:text-2xl font-normal text-[#F5F5F5] leading-relaxed max-w-2xl mx-auto">
             Believe in Your <span className="text-[#C8A45D] font-bold">Potential</span>. Build Your{" "}
@@ -69,10 +61,8 @@ export function Hero() {
           </div>
 
           {/* Refined Athletic Proof Metrics */}
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-6 pt-8 border-t border-white/[0.08]">
+          <div className="grid grid-cols-2 gap-8 max-w-sm mx-auto pt-8 border-t border-white/[0.08]">
             {[
-              { value: "07", label: "PRACTICE AREAS" },
-              { value: "GLOBAL", label: "CLUB NETWORK" },
               { value: "LONDON", label: "OPERATIONS HQ" },
               { value: "FIFA", label: "LICENSED CONDUCT" },
             ].map((stat, idx) => (
