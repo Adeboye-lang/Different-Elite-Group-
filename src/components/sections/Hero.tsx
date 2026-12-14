@@ -4,7 +4,6 @@ import React from "react";
 import Image from "next/image";
 import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
-import { siteConfig } from "@/src/config/site";
 import { Button } from "@/src/components/ui/Button";
 import { PitchLines } from "@/src/components/ui/PitchLines";
 
@@ -49,7 +48,9 @@ export function Hero() {
 
           {/* Supporting statement */}
           <p className="text-lg sm:text-xl md:text-2xl font-normal text-[#F5F5F5] leading-relaxed max-w-2xl mx-auto">
-            {siteConfig.supportingStatement}
+            Believe in Your <span className="text-[#C8A45D]">Potential</span>. Build Your{" "}
+            <span className="text-[#C8A45D]">Future</span>. Become{" "}
+            <span className="text-[#C8A45D]">Elite</span>.
           </p>
 
           {/* Action CTAs */}
