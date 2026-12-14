@@ -63,7 +63,7 @@ export function Navbar() {
                     className={`relative text-xs uppercase font-display tracking-[0.22em] transition-all duration-200 py-1.5 ${
                       isActive
                         ? "text-white font-bold"
-                        : "text-[#868A92] hover:text-white font-medium"
+                        : "text-white/70 hover:text-white font-medium"
                     }`}
                   >
                     <span>{item.label}</span>
