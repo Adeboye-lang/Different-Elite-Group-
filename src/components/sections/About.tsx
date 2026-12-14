@@ -145,7 +145,7 @@ export function About() {
             </div>
           </motion.div>
 
-          {/* Right Column (7 cols): Editorial Narrative & Core Practice Pillars */}
+          {/* Right Column (7 cols): Core Practice Pillars */}
           <motion.div
             initial={{ opacity: 0, x: 25 }}
             whileInView={{ opacity: 1, x: 0 }}
@@ -153,21 +153,8 @@ export function About() {
             transition={{ duration: 0.7, delay: 0.1 }}
             className="lg:col-span-7 space-y-9"
           >
-            {/* Lead Headline Statement */}
-            <div className="space-y-4">
-              <span className="text-xs uppercase font-display tracking-[0.24em] text-[#C8A45D] font-bold block">
-                THE PHILOSOPHY BEHIND DEG
-              </span>
-              <h3 className="text-2xl sm:text-3xl md:text-4xl font-display font-extrabold text-white uppercase tracking-tight leading-[1.05]">
-                We Believe in Recognising the <span className="text-[#C8A45D]">Individual</span> Behind the Talent.
-              </h3>
-              <p className="text-base sm:text-lg text-[#B4B8BF] font-normal leading-relaxed border-l-2 border-[#45AAA1] pl-6 py-1">
-                At Different Elite Group, we understand that football is more than just a sport. For many players, it is a lifelong ambition, an opportunity to rewrite their family's future, and a pursuit that demands total dedication.
-              </p>
-            </div>
-
             {/* 3 Core Practice Pillars */}
-            <div className="space-y-5 pt-2 border-t border-white/[0.08]">
+            <div className="space-y-5">
               {[
                 {
                   icon: <Users className="w-5 h-5 text-[#45AAA1]" />,

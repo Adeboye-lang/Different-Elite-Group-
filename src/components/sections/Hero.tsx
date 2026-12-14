@@ -11,7 +11,7 @@ export function Hero() {
   return (
     <section
       id="hero"
-      className="relative min-h-screen pt-36 pb-20 lg:pt-40 lg:pb-28 flex flex-col justify-center bg-[#16181C] overflow-hidden"
+      className="relative min-h-screen pt-36 pb-20 lg:pt-40 lg:pb-28 flex flex-col justify-center bg-[#07373B] overflow-hidden"
     >
       {/* Stadium pitch atmospheric backdrop */}
       <div className="absolute inset-0 pointer-events-none overflow-hidden select-none">
@@ -23,8 +23,8 @@ export function Hero() {
           sizes="100vw"
           className="object-cover object-center opacity-30 mix-blend-luminosity grayscale filter contrast-125 brightness-75"
         />
-        <div className="absolute inset-0 bg-gradient-to-r from-[#16181C] via-[#16181C]/90 to-[#16181C]/60" />
-        <div className="absolute inset-0 bg-gradient-to-b from-[#16181C] via-transparent to-[#16181C]" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#07373B] via-[#07373B]/75 to-[#07373B]" />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#07373B] via-transparent to-[#07373B]" />
       </div>
 
       {/* Layered pitch markings */}

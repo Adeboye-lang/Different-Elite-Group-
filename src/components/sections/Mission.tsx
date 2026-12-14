@@ -71,10 +71,6 @@ export function Mission() {
                 We aim to support players at every stage of their football journey, from promising young talents taking their first steps towards professional football to established players looking to progress to the next level.
               </p>
 
-              <p className="text-white text-base md:text-lg font-normal border-l-2 border-[#45AAA1] pl-5">
-                Our focus is not simply on helping players secure opportunities. It is about helping them make the right decisions, develop the right mindset and build the foundations for long-term success.
-              </p>
-
               <p>
                 We want every player associated with Different Elite Group to feel supported, valued, respected and confident that they have people genuinely invested in their future.
               </p>
