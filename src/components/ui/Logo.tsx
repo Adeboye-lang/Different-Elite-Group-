@@ -33,7 +33,7 @@ export function Logo({ className = "", showSubtitle = true }: LogoProps) {
           <span className="text-[8.5px] uppercase tracking-[0.32em] text-[#868A92] font-medium mt-1.5 flex items-center gap-1.5">
             <span>Football Agency</span>
             <span className="w-1 h-1 rounded-full bg-[#45AAA1]" />
-            <span>London, UK</span>
+            <span>UK</span>
           </span>
         )}
       </div>
