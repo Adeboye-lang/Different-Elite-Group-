@@ -106,7 +106,7 @@ export function Contact() {
             <Globe className="w-4 h-4 text-[#45AAA1] shrink-0" />
             <div>
               <span className="text-xs font-display uppercase tracking-wider text-white font-bold block">
-                {siteConfig.location.country} • {siteConfig.location.scope}
+                {siteConfig.location.scope}
               </span>
               <span className="text-xs text-[#B4B8BF] font-light">
                 Representing footballers across domestic divisions and global leagues.

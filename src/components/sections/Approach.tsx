@@ -100,9 +100,6 @@ export function Approach() {
                   “Your Journey.<br />
                   <span className="text-[#C8A45D]">Our Commitment.”</span>
                 </h3>
-                <p className="text-xs sm:text-sm text-[#B4B8BF] font-light leading-relaxed pt-2">
-                  Operating from London, UK with global reach, we adhere to the highest codes of professional player representation, athlete wellbeing, and ethical governance.
-                </p>
               </div>
             </div>
           </motion.div>

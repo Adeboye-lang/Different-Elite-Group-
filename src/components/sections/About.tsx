@@ -56,7 +56,7 @@ export function About() {
             label="01 / IDENTITY & ETHOS"
             title="Every Player Has a Story. Every Journey Deserves a Pathway."
             accentText="Pathway."
-            subtitle="Different Elite Group is a premier London-based football agency built on passion, ambition, trust and an uncompromising commitment to athletic and human potential."
+            subtitle="Different Elite Group is a football agency built on passion, ambition, trust and an uncompromising commitment to athletic and human potential."
           />
         </div>
 

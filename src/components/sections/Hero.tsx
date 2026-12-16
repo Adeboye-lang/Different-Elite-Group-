@@ -1,7 +1,5 @@
 "use client";
-
 import React from "react";
-import Image from "next/image";
 import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
 import { Button } from "@/src/components/ui/Button";
@@ -11,22 +9,8 @@ export function Hero() {
   return (
     <section
       id="hero"
-      className="relative min-h-screen pt-36 pb-20 lg:pt-40 lg:pb-28 flex flex-col justify-center bg-[#14161A] overflow-hidden"
+      className="relative min-h-screen pt-36 pb-20 lg:pt-40 lg:pb-28 flex flex-col justify-center bg-[#16181C] overflow-hidden"
     >
-      {/* Stadium pitch atmospheric backdrop */}
-      <div className="absolute inset-0 pointer-events-none overflow-hidden select-none">
-        <Image
-          src="/images/pathway-pitch.jpg"
-          alt=""
-          fill
-          priority
-          sizes="100vw"
-          className="object-cover object-center opacity-75 filter contrast-110 brightness-75"
-        />
-        <div className="absolute inset-0 bg-[#14161A]/35" />
-        <div className="absolute inset-0 bg-gradient-to-b from-[#14161A]/70 via-transparent to-[#191B1F]" />
-      </div>
-
       {/* Layered pitch markings */}
       <PitchLines className="absolute inset-0 w-full h-full text-white/[0.04]" />
 
@@ -39,7 +23,7 @@ export function Hero() {
           className="max-w-3xl mx-auto text-center space-y-8"
         >
           {/* Supporting statement */}
-          <p className="text-lg sm:text-xl md:text-2xl font-normal text-[#F5F5F5] leading-relaxed max-w-2xl mx-auto">
+          <p className="text-lg sm:text-xl md:text-2xl font-normal text-[#F5F5F5] leading-relaxed max-w-2xl mx-auto drop-shadow-[0_2px_10px_rgba(0,0,0,0.85)]">
             Believe in Your <span className="text-[#C8A45D] font-bold">Potential</span>. Build Your{" "}
             <span className="text-[#C8A45D] font-bold">Future</span>. Become{" "}
             <span className="text-[#C8A45D] font-bold">Elite</span>.
